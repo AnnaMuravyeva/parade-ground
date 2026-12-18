@@ -5,7 +5,7 @@ const times = [
     "Morning",
     "7–8 AM",
     "A quiet beginning",
-    "Dog walkers, runners and track athletes share the field. Maintenance workers prepare the space for the day.",
+    "The field is relatively quiet in the morning, with a few people walking their dogs, running, or practicing on the track. Maintenance workers can also be seen cleaning the area.",
     "morning.jpg",
   ],
   [
@@ -19,7 +19,7 @@ const times = [
     "Evening",
     "5–6 PM",
     "The field comes alive",
-    "Football and baseball practices, cycling, picnics and family gatherings make the field noticeably louder and busier.",
+    "In the evening, the field becomes noticeably louder and busier. Some people come to practice football or baseball, while others ride their bikes, have picnics, or spend time with their families.",
     "evening.jpg",
   ],
 ];
@@ -27,37 +27,37 @@ const history = [
   [
     "Early History",
     "Before the Parade Ground",
-    "Indigenous people used this land long before it became a public park. Pottery, stone tools, piles of shells and human remains were later discovered in the area. These discoveries provide evidence of a much longer history that is not immediately visible to people visiting the Parade Ground today.",
+    "Long before this land became a public park, it was used by Indigenous people. Pottery, stone tools, piles of shells, and human remains were later discovered in the area. I found this particularly interesting because you wouldn't know much about this part of the park's history just by walking through the Parade Ground today.",
     "indigenous-map.png",
     "J. B. James, map of an Indigenous village site explored in 1889–1890. Source: NYC archaeological investigation, Figure 3.",
   ],
   [
     "1890",
     "A military landscape",
-    "In December 1890, the New-York Daily Tribune reported that workers preparing the land for the National Guard's Parade Ground had discovered evidence of earlier Indigenous use. What I found especially interesting was that the construction of the Parade Ground itself led to the discovery of evidence of people who had used this land long before. The name Parade Ground still serves as a reminder of its military past.",
+    "In December 1890, the New-York Daily Tribune published an article about the discoveries made by workers preparing the land for the National Guard's Parade Ground. What I found interesting was that the construction of the Parade Ground itself led to the discovery of evidence of people who had used this land long before. The name Parade Ground is still a reminder of its military past.",
     "",
     "“Old Indian Relics” (1890).",
   ],
   [
     "1911",
     "A place on the map",
-    "A map published in the Atlas of the City of New York in 1911 identifies this area as the Parade Grounds. The map also shows Broadway, the park's lake and Van Cortlandt Station. It illustrates how the park was connected to the growing city through roads and transportation. Interestingly, the remains of the railroad can still be seen in certain areas of the park today. Before conducting this research, I had always wondered what these tracks were originally used for.",
+    "A map published in the Atlas of the City of New York in 1911 identifies this area as the Parade Grounds. The map also shows Broadway, the park's lake, and Van Cortlandt Station. What caught my attention was the railroad, as its remains can still be seen in certain areas of the park today. Before this research project, I had always wondered what these tracks were originally used for.",
     "historic-map.png",
     "G. W. Bromley & Co. (1911), Plate 43, NYPL Digital Collections.",
   ],
   [
     "1935",
     "A public landscape",
-    "A photograph taken by the New York City Department of Parks on April 21, 1935, shows litter scattered across the Parade Ground. I was surprised by this photograph because during my own observations, the field was very clean. I also noticed workers maintaining the area. This made me wonder how the maintenance of public spaces, as well as people's attitudes towards them, may have changed over time.",
+    "A photograph taken by the New York City Department of Parks on April 21, 1935, shows litter scattered across the Parade Ground. I was surprised by this photograph because during my own observations, the field was very clean. I also noticed workers maintaining the area. This made me wonder how the maintenance of the park and people's attitudes towards public spaces have changed over time.",
     "historic-photo.png",
     "NYC Department of Parks (1935), NYC Municipal Archives.",
   ],
   [
     "2026",
     "A shared space",
-    "Today, the Parade Ground serves a very different purpose. It is a place for sports, exercise, relaxation and community gatherings. Its transformation over time reflects how the same piece of land can serve completely different purposes depending on the needs of society. However, not all parts of its history are equally visible today.",
-    "parade.jpeg",
-    "Skyscanner",
+    "Today, people come to the Parade Ground to exercise, play sports, relax, and spend time with friends and family. I find it interesting how the same piece of land has been used for such different purposes throughout history. But most of this history is not something you would notice when visiting the park today.",
+    "view1.jpg",
+    "Photograph by Anna Muravyeva, 2026.",
   ],
 ];
 const data = {
@@ -103,7 +103,7 @@ function Section({ id, num, title, children }) {
 }
 export default function App() {
   const [time, setTime] = useState(0),
-    [era, setEra] = useState(2),
+    [era, setEra] = useState(0),
     [year, setYear] = useState("2020");
   const t = times[time],
     h = history[era];
@@ -152,20 +152,15 @@ export default function App() {
           title="More than just a field."
         >
           <p className="lead">
-            How has the Parade Ground evolved into a shared public space, and
-            why should it be preserved for different generations?
+            How has the Parade Ground changed over time, and why is it important to preserve this space for future generations?
           </p>
           <div className="split">
             <div>
               <p>
-                I visit the Parade Ground regularly to walk my dog. Located in
-                the northwest Bronx, this open field is surrounded by a walking
-                and running path, trees and sports facilities. Broadway runs
-                along one side.
+                I chose the Parade Ground as my site because it is a place I visit regularly to walk my dog. Located in the northwest Bronx, the Parade Ground is a large open grassy field surrounded by trees, a walking and running path, and sports facilities. Broadway runs along one side of the field.
               </p>
               <p>
-                What looks like an ordinary field is a place where different
-                histories, communities and everyday routines come together.
+                Before taking this course, I had never really thought about the history of this place or the role it plays in the lives of the people who visit it. Throughout this semester, I was able to learn more about a place that has been part of my everyday life for years.
               </p>
               <Photo
                 file="view2.jpg"
@@ -184,7 +179,7 @@ export default function App() {
               loading="lazy"
             />
             <figcaption>
-              Location map: Northwest Bronx, around Broadway and Van Cortlandt
+              Location map: northwest Bronx, around Broadway and Van Cortlandt
               Park. © OpenStreetMap contributors.{" "}
               <a
                 href="https://www.openstreetmap.org/search?query=Van%20Cortlandt%20Park%20Parade%20Ground"
@@ -203,20 +198,19 @@ export default function App() {
           title="One field, three moments."
         >
           <p>
-            What stood out to me during my observations was how the
-            meaning of the Parade Ground changed throughout the day,
-            even though its physical layout remained the same. In the
-            morning, it was primarily a place for exercise and personal
-            routines, while in the evening, it became a much more social
-            space where people gathered with friends and family.
+            What stood out to me during my observations was how the meaning
+             of the Parade Ground changed throughout the day, even though physically 
+             nothing changed. In the morning, it was primarily a place where people 
+             came to exercise, walk their dogs, and just enjoy some fresh air. 
+             In the evening, however, it became a much more social space where 
+             people gathered with friends and family.
           </p>
           <p>
-            The flexibility of the Parade Ground allows people to use
-            it in different ways without necessarily interfering with
-            one another. Some activities require designated facilities,
-            such as tennis courts and sports fields, while others simply
-            require an open space. This is one of the reasons why
-            preserving the open areas of the park is so important.
+            What I like about the Parade Ground is its flexibility. People can use the same space 
+            in different ways without getting in each other's way. Some activities 
+            require designated areas, such as tennis courts and sports fields, while 
+            others simply require an open space. This is one of the reasons why preserving 
+            the open areas of the park is so important.
           </p>
           <div className="tabs">
             {times.map((x, i) => (
@@ -255,8 +249,7 @@ export default function App() {
           title="A place through time."
         >
           <p>
-            Before it became the space I know today, the land served very
-            different purposes.
+            One of the things I was most interested in learning about was the history of the Parade Ground. I had been visiting this place without knowing much about its past or even why it was called the Parade Ground.
           </p>
           <div className="tabs timeline">
             {history.map((x, i) => (
@@ -291,12 +284,10 @@ export default function App() {
           title="Different generations, shared space."
         >
           <p>
-            Two nearby census tracts have strikingly different age
-            distributions. Tract 351 lies directly west of the field, while
-            Tract 345 is farther north along Broadway.
+            During my observations, I noticed that people of many different ages visit the Parade Ground. This made me wonder who actually lives near the park and how the age distribution of these neighborhoods compares to that of the Bronx as a whole.
           </p>
           <p>
-            For this research, I used 2010 and 2020 Census data accessed through Social Explorer. I divided the population into four age groups and compared the two nearby census tracts with the Bronx as a whole in 2020. I also examined how the populations of the two neighborhoods changed over ten years.
+            For my census research, I focused on Census Tracts 351 and 345 because both are located near the Parade Ground. Tract 351 is directly west of the field, while Tract 345 is a little farther north along Broadway. I used census data from Social Explorer and divided the population into four age groups. I compared both tracts with the Bronx as a whole in 2020 and also looked at the 2010 Census to see how the populations of these neighborhoods changed over ten years.
           </p>
           <div className="stats">
             <div>
@@ -359,13 +350,13 @@ export default function App() {
             </small>
           </div>
           <p>
-            One of the most interesting findings was how different these neighboring communities were. In 2020, 40.7% of Tract 351 residents were between 18 and 34, compared to 25.3% in the Bronx as a whole. In contrast, 23.8% of Tract 345 residents were 65 or older.
+            One of the most interesting findings was how different the age distributions of these two neighborhoods were despite the fact that they are located right next to each other. In 2020, 40.7% of residents in Tract 351 were between the ages of 18 and 34, compared to 25.3% in the Bronx as a whole. Meanwhile, 23.8% of residents in Tract 345 were 65 or older.
           </p>
           <p>
-            Both tracts experienced an increase in the share of residents aged 65 and older between 2010 and 2020. This raises questions about how public spaces can adapt to changing needs. Accessible walking paths, benches and shaded areas could be just as important as sports facilities and recreational programs.
+            Another thing I noticed was that the percentage of residents aged 65 and older increased in both census tracts between 2010 and 2020. I think this is important to consider when making decisions about the park. While some people may come to the Parade Ground to play sports, others may benefit more from accessible walking paths, benches, and shaded areas.
           </p>
           <p>
-            One limitation of this research is that census data tells us who lives near the park, but not who actually visits it. With that being said, these differences highlight the importance of having a public space that can accommodate people of different generations.
+            The census data tells us who lives near the park, but not necessarily who uses it. Still, I think these findings show why it is so important to have a public space where people of all ages can find something to do.
           </p>
         </Section>
         <Section
@@ -373,34 +364,33 @@ export default function App() {
           num="05 / POLICY & POWER"
           title="Who shapes public space?"
         >
-          <p className="lead">The way people experience public space is influenced not only by its physical environment, but also by the decisions made about it.</p>
+          <p className="lead">The way people use and experience the Parade Ground depends not only on the space itself, but also on the decisions made about it.</p>
           <div className="split">
             <div>
               <h3>Whose history remains visible?</h3>
-              <p>The name Parade Ground still serves as a reminder of its military past. However, very little can be learned about its much older Indigenous history simply by walking through the field.</p>
-              <p>This made me think about how the people who controlled and developed the land influenced which parts of its history remain visible today. Historical signs and educational programs could help visitors learn more about the history of the land.</p>
+              <p>The name Parade Ground is still a reminder of its military past. However, there is very little that visitors can learn about its much older Indigenous history simply by walking through the field.</p>
+              <p>This made me think about how the people who had control over the land also played a role in deciding which parts of its history we learn about today. I think adding historical signs and offering educational programs would help visitors learn more about the history of the land.</p>
             </div>
             <div>
               <h3>Who keeps it usable?</h3>
-              <p>During my observations, I noticed workers maintaining the field. While visitors may not always pay attention to this work, maintenance plays an important role in making the park welcoming and usable.</p>
-              <p>Decisions about public funding, maintenance and infrastructure affect people’s experiences. A public space may be open to everyone, but that does not necessarily mean it is equally accessible to everyone.</p>
+              <p>During my observations, I noticed workers maintaining the field. This is something that people visiting the park may not necessarily pay attention to, but it plays an important role in making the park a pleasant place for all of us.</p>
+              <p>Decisions about how money is spent on the park also affect the people who use it. Just because a public space is open to everyone doesn't necessarily mean that it is equally accessible to everyone.</p>
             </div>
           </div>
           <div className="split">
             <div>
               <h3>Who gets to use the space?</h3>
-              <p>The Parade Ground accommodates organized sports and informal recreation. While some visitors need designated sports facilities, others come to walk, relax or spend time with their families.</p>
-              <p>Decisions about how much space is dedicated to particular activities influence who benefits from the park. I think it is important to maintain a balance between organized activities and open areas that people can use freely.</p>
+              <p>People come to the Parade Ground for many different reasons. Some come to practice sports, while others simply want to go for a walk, relax, or spend time with their families.</p>
+              <p>If more of the field were dedicated to one particular activity, there would be less space available for other activities. This is why I think it is important to maintain a balance between designated sports areas and open spaces that people can use freely.</p>
             </div>
             <div>
               <h3>Why does public space matter?</h3>
-              <p>In a densely populated city like New York, not everyone has access to private outdoor space. Public parks provide opportunities for exercise, relaxation and social interaction without requiring people to spend money.</p>
-              <p>My census research also shows why planning for different age groups is important. Even two neighborhoods located close to one another can have very different populations and potentially different recreational needs.</p>
+              <p>In a city like New York, not everyone has access to a backyard or another private outdoor space. Public parks give people a place where they can exercise, relax, and spend time with others without having to spend money.</p>
+              <p>As my census research showed, even two neighborhoods located close to one another can have very different age distributions. I think this is something we should keep in mind when making decisions about public spaces.</p>
             </div>
           </div>
           <p className="lead">
-            Public space is shaped both by institutions and by the everyday
-            activities of the people who use it (Low 2014).
+            Public space is shaped both by institutions and by the everyday activities of the people who use it (Low 2014).
           </p>
         </Section>
         <Section
@@ -409,18 +399,16 @@ export default function App() {
           title="A space worth preserving."
         >
           <p className="lead">
-            The Parade Ground matters because different generations and
-            communities can share the same space without needing to use it in
-            the same way.
+            The Parade Ground is important because it gives people of different ages and backgrounds a place where they can spend their free time in different ways.
           </p>
           <p>
-            Throughout my research, I was able to see how the Parade Ground has changed not only throughout history, but also throughout a single day. Its meaning is constantly shaped by the people who use it and the decisions made about it.
+            Before this research project, I never really thought about how much history this place holds. Throughout this semester, I was able to learn more about its past, the people living near it, and the different ways in which people use it today.
           </p>
           <p>
-            I think future planning should focus on three things: preserving open space for informal recreation, maintaining accessible paths and facilities for people of different ages, and making the history of the land more visible to visitors.
+            As the park continues to change over time, I think it is important to preserve its open areas and make sure it remains accessible to people of all ages. I would also love to see more signs throughout the park that tell visitors about the history of the land.
           </p>
           <p>
-            Rather than developing the Parade Ground around the needs of one particular group, I believe its flexibility should be preserved. What makes this place valuable is that people can share the same space without necessarily using it in the same way.
+            I hope the Parade Ground remains a place where people can come to play sports, walk their dogs, spend time with their families, or simply enjoy being outside. I think the fact that this space can serve so many different purposes is what makes it worth preserving.
           </p>
           <figure className="closing-photo">
           <img
