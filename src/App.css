@@ -1,0 +1,288 @@
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #203b2e;
+  color: #f7f4eb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 5%;
+  gap: 20px;
+}
+nav div {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+nav a {
+  text-decoration: none;
+  font-size: 13px;
+}
+.brand {
+  letter-spacing: 2px;
+  font-weight: bold;
+}
+header {
+  min-height: 85vh;
+  background:
+    linear-gradient(90deg, #142c22e8, #142c2260),
+    url("/images/hero.jpg") center/cover,
+    #294b37;
+  color: #fff8e9;
+  display: flex;
+  align-items: center;
+  padding: 8%;
+}
+h1,
+h2,
+h3 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  line-height: 1.12;
+}
+h1 {
+  font-size: clamp(64px, 10vw, 145px);
+  letter-spacing: -0.06em;
+}
+header p {
+  font-size: clamp(18px, 2.4vw, 27px);
+  max-width: 620px;
+}
+header small {
+  display: block;
+  margin-top: 30px;
+}
+.eyebrow {
+  font-size: 12px;
+  letter-spacing: 2.4px;
+  font-weight: bold;
+  margin-bottom: 18px;
+}
+.cta {
+  display: inline-block;
+  padding: 12px 24px;
+  border: 1px solid #f5edda;
+  text-decoration: none;
+  border-radius: 2px;
+}
+main {
+  max-width: 1120px;
+  margin: auto;
+  padding: 0 5%;
+}
+section {
+  padding: 85px 0;
+  border-bottom: 1px solid #d6d8c8;
+}
+h2 {
+  font-size: clamp(38px, 6vw, 76px);
+  letter-spacing: -0.045em;
+  margin-bottom: 24px;
+}
+h3 {
+  font-size: 32px;
+}
+.lead {
+  font-family: Georgia, serif;
+  font-size: clamp(23px, 3vw, 33px);
+  line-height: 1.4;
+}
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  align-items: center;
+  margin: 28px 0;
+}
+figure {
+  margin: 22px 0;
+}
+figure img {
+  width: 100%;
+  border-radius: 5px;
+}
+figcaption,
+small {
+  font-size: 12px;
+  color: #657365;
+}
+header small {
+  color: #e6e8d7;
+}
+figcaption {
+  margin-top: 9px;
+}
+iframe {
+  width: 100%;
+  height: 360px;
+  border: 0;
+  border-radius: 5px;
+}
+.placeholder {
+  min-height: 220px;
+  background: #e2e6d8;
+  border: 1px dashed #8d9c83;
+  display: grid;
+  place-content: center;
+  text-align: center;
+  padding: 20px;
+}
+.tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+.tabs button {
+  border: 1px solid #a4ad9a;
+  background: transparent;
+  color: #263c30;
+  padding: 9px 20px;
+  border-radius: 30px;
+}
+.tabs button.active {
+  background: #315b43;
+  color: white;
+  border-color: #315b43;
+}
+.panel {
+  background: #fffdf6;
+  padding: 30px;
+  border: 1px solid #e0e0d2;
+  border-radius: 8px;
+}
+.quote {
+  background: #294b37;
+  color: #f7f4eb;
+  font-family: Georgia, serif;
+  font-size: 35px;
+  padding: 40px;
+  border-radius: 5px;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 30px 0;
+}
+.stats div {
+  background: #e6e9dc;
+  padding: 20px;
+  font-size: 13px;
+}
+.stats strong {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 55px;
+  font-weight: 400;
+}
+.charthead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.legend {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  font-size: 13px;
+}
+.legend i {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  margin-right: 6px;
+}
+.group {
+  margin: 18px 0;
+}
+.barrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  margin: 4px 0;
+}
+.track {
+  flex: 1;
+  background: #efefe6;
+  height: 15px;
+}
+.track div {
+  height: 100%;
+  transition: width 0.3s;
+}
+.barrow span {
+  width: 45px;
+  text-align: right;
+}
+footer {
+  background: #203b2e;
+  color: #f7f4eb;
+  text-align: center;
+  padding: 30px;
+  font-size: 13px;
+}
+@media (max-width: 650px) {
+  nav {
+    position: relative;
+    display: block;
+  }
+  nav div {
+    gap: 12px;
+    margin-top: 10px;
+  }
+  .split {
+    grid-template-columns: 1fr;
+  }
+  .stats {
+    grid-template-columns: 1fr;
+  }
+  section {
+    padding: 50px 0;
+  }
+  .panel {
+    padding: 18px;
+  }
+  header {
+    min-height: 70vh;
+  }
+}
+header#top {
+  background:
+    linear-gradient(90deg, rgba(15, 35, 25, 0.85), rgba(15, 35, 25, 0.25)),
+    url("/images/hero.JPG") center center / cover no-repeat;
+}
+
+/* Consistent field observation photographs */
+#day .split figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 5px;
+}
+
+#day .split figure {
+  width: 100%;
+  margin: 0;
+}
+
+.photo-note {
+  font-size: 12px;
+  color: #657365;
+  margin-top: 16px;
+}
+
+.closing-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2.5 / 1;
+  object-fit: cover;
+  object-position: center 25%;
+  border-radius: 5px;
+}
