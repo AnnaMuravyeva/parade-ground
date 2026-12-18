@@ -157,7 +157,7 @@ export default function App() {
           <div className="split">
             <div>
               <p>
-                I chose the Parade Ground as my site because it is a place I visit regularly to walk my dog. Located in the northwest Bronx, the Parade Ground is a large open grassy field surrounded by trees, a walking and running path, and sports facilities. Broadway runs along one side of the field.
+                I chose the Parade Ground as my site because it is a place I visit regularly to walk my dog. Located in the northwest Bronx, the Parade Ground is a large open grassy field surrounded by trees, a walking and running path, and sports facilities. Broadway runs along one side of the field (Van Cortlandt Park Alliance 2023).
               </p>
               <p>
                 Before taking this course, I had never really thought about the history of this place or the role it plays in the lives of the people who visit it. Throughout this semester, I was able to learn more about a place that has been part of my everyday life for years.
@@ -240,7 +240,7 @@ export default function App() {
           </div>
           <Photo
             file="parade.jpeg"
-            caption="An elevated view of the Parade Ground and the surrounding urban landscape. Source: Skyscanner."
+            caption="A view of the Parade Ground and the surrounding neighborhood. Source: Skyscanner."
           />
         </Section>
         <Section
@@ -300,6 +300,7 @@ export default function App() {
               <strong>15.2</strong>Years of difference (2020)
             </div>
           </div>
+          <small>Source: U.S. Census Bureau (2020b), via Social Explorer.</small>
           <div className="panel">
             <div className="charthead">
               <h3>Age distribution, {year}</h3>
@@ -350,10 +351,10 @@ export default function App() {
             </small>
           </div>
           <p>
-            One of the most interesting findings was how different the age distributions of these two neighborhoods were despite the fact that they are located right next to each other. In 2020, 40.7% of residents in Tract 351 were between the ages of 18 and 34, compared to 25.3% in the Bronx as a whole. Meanwhile, 23.8% of residents in Tract 345 were 65 or older.
+            One of the most interesting findings was how different the age distributions of these two neighborhoods were despite the fact that they are located right next to each other. In 2020, 40.7% of residents in Tract 351 were between the ages of 18 and 34, compared to 25.3% in the Bronx as a whole. Meanwhile, 23.8% of residents in Tract 345 were 65 or older (U.S. Census Bureau 2020a).
           </p>
           <p>
-            Another thing I noticed was that the percentage of residents aged 65 and older increased in both census tracts between 2010 and 2020. I think this is important to consider when making decisions about the park. While some people may come to the Parade Ground to play sports, others may benefit more from accessible walking paths, benches, and shaded areas.
+            Another thing I noticed was that the percentage of residents aged 65 and older increased in both census tracts between 2010 and 2020 (U.S. Census Bureau 2010a, 2020a). I think this is important to consider when making decisions about the park. While some people may come to the Parade Ground to play sports, others may benefit more from accessible walking paths, benches, and shaded areas.
           </p>
           <p>
             The census data tells us who lives near the park, but not necessarily who uses it. Still, I think these findings show why it is so important to have a public space where people of all ages can find something to do.
@@ -412,11 +413,11 @@ export default function App() {
           </p>
           <figure className="closing-photo">
           <img
-            src="/images/conclusion.jpg"
-            alt="People enjoying the Parade Ground"
+            src="/images/dog.jpg"
+            alt="Yeva resting on the grass at the Parade Ground"
           />
           <figcaption>
-            The Parade Ground. Source: Living New Deal.
+            My dog Yeva at the Parade Ground. Photograph by Anna Muravyeva.
           </figcaption>
         </figure>
         </Section>
@@ -491,6 +492,23 @@ export default function App() {
               . Social Explorer.
             </p>
           ))}
+          <p>
+            Van Cortlandt Park Alliance. 2023. Map of the Parade Ground and its recreational facilities.
+          </p>
+          <p>
+            Skyscanner. n.d.{" "}
+            <a href="https://www.skyscanner.com/destinations/advice/golf-courses-nyc">
+              Golf courses in NYC.
+            </a>{" "}
+            Photograph of the Parade Ground.
+          </p>
+          <p>
+            Wikipedia. n.d.{" "}
+            <a href="https://en.wikipedia.org/wiki/Van_Cortlandt_Park">
+              Van Cortlandt Park.
+            </a>{" "}
+            Background photograph (via Wikimedia Commons).
+          </p>
           <p>
             OpenStreetMap contributors.{" "}
             <a href="https://www.openstreetmap.org/copyright">
